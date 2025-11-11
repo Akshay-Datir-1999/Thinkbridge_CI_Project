@@ -1,0 +1,6 @@
+venv/
+__pycache__/
+test-results/
+report.html
+*.zip
+*.pyc
